@@ -1,0 +1,4 @@
+# Three UUIDv1 values in time order (RFC 9562 Appendix A.1 first).
+c232ab00-9414-11ec-b3c8-9f6bdeced846
+0232ab00-9415-11ec-b3c8-9f6bdeced846
+02cb4180-9415-11ec-b3c8-9e6bdeced846
