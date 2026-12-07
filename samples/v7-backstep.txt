@@ -1,0 +1,6 @@
+# UUIDv7 list with a clock step back and a duplicate.
+017f22e2-79b0-7cc3-98c4-dc0c0c07398f
+017f22e2-79b1-7000-8000-000000000001
+
+017f22e2-79b0-7cc4-98c4-dc0c0c07398f
+017F22E2-79B0-7CC3-98C4-DC0C0C07398F

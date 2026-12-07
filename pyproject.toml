@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uuid-check"
+version = "0.1.0"
+description = "Offline RFC 9562 UUID parser and list checker: versions, timestamps, name-based rebuilds and errata-corrected vectors."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["uuid", "uuidv7", "rfc9562", "guid", "timestamp", "validator", "cli"]
+
+[project.scripts]
+uuid-check = "uuid_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/uuid-check"
+Issues = "https://github.com/bde-labs/uuid-check/issues"
+
+[tool.setuptools]
+packages = ["uuid_check"]
